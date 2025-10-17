@@ -1,0 +1,52 @@
+Comandos usados practica 1
+======================================================
+
+nano /etc/default/grub (Para editar el tiempo de espera)
+
+grub2-mkconfig -o /boot/grub2/grub.cfg (Para aplicar la configuración de GRUB)
+
+reboot -f (Para reiniciar y comprobar)
+
+sudo touch /.autorelabel (Para SELinux, preparación para cambio de contraseña)
+
+passwd root (Para cambiar la contraseña de root en el modo bash/emergencia)
+
+Comandos usados practica 2
+======================================================
+
+cd / (Ir a la raíz)
+
+mkdir backups (Crear directorio de backups)
+
+cd backups (Entrar al directorio de backups)
+
+nano backup.sh (Crear/editar el script de backup)
+
+chmod 744 backup.sh (Dar permisos de ejecución)
+
+./backup.sh (Ejecutar el script)
+
+tar -xzvf nombre_archivo.tar.gz (Para descomprimir y comprobar)
+
+nano ifconfig.sh (Crear/editar el script de ifconfig)
+
+./ifconfig.sh (Ejecutar el script que guarda la configuración IP)
+
+Comandos usados practica 3
+======================================================
+
+dnf install openssh-server (Instalar SSH, si no está)
+
+systemctl start sshd (Iniciar el servicio SSH)
+
+systemctl enable sshd (Habilitar el inicio automático de SSH)
+
+systemctl status sshd (Verificar el estado del servicio SSH)
+
+hostname -I (Verificar la dirección IP de la VM)
+
+ssh nombre_usuario@IP_de_la_VM (Conexión SSH desde la máquina física)
+
+ssh-keygen (Generar claves SSH en la máquina física)
+
+nano authorized_keys (Crear/editar el archivo para pegar la clave pública en la VM)
