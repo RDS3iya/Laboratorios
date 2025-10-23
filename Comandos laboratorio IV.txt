@@ -1,0 +1,60 @@
+Comandos usados practica 1
+======================================================
+
+sudo dnf install httpd
+
+sudo systemctl enable httpd
+
+sudo systemctl start httpd
+
+sudo firewall-cmd --zone=public --add-port=80/tcp --permanent
+
+sudo firewall-cmd --zone=public --add-port=8080/tcp --permanent
+
+sudo firewall-cmd --reload
+
+sudo mkdir -p /var/www/vhosts/sitio1
+
+sudo mkdir -p /var/www/vhosts/sitio2
+
+sudo nano /var/www/vhosts/sitio1/index.html (Para crear el contenido "Hola Mundo.")
+
+sudo nano /var/www/vhosts/sitio2/index.html (Para crear el contenido de nombre/matrícula/materia)
+
+sudo nano /etc/httpd/conf/httpd.conf (Para agregar las directivas de Virtual Host)
+
+sudo systemctl restart httpd
+
+Comandos usados practica 2
+======================================================
+
+sudo dnf install postfix
+
+sudo systemctl enable postfix
+
+sudo systemctl start postfix
+
+sudo firewall-cmd --zone=public --add-service=smtp --permanent
+
+sudo firewall-cmd --reload
+
+sudo dnf install mailx
+
+echo "Mi Nombre y Matricula" | mail -s "MamboSeFueALaGuerra" "os3conadrian@gmail.com"
+
+Comandos usados practica 3
+======================================================
+
+sudo dnf install cups cups-pdf
+
+sudo systemctl enable cups
+
+sudo systemctl start cups
+
+sudo firewall-cmd --zone=public --add-port=631/tcp --permanent
+
+sudo firewall-cmd --reload
+
+http://localhost:631 (Acceder desde el navegador de la VM para configurar la impresora PDF)
+
+http://IP_de_la_VM:631 (Acceder desde el PC Cliente para agregar la impresora)
